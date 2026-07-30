@@ -1,15 +1,19 @@
 import { Image } from 'expo-image';
 import * as Haptics from 'expo-haptics';
 import type { ComponentProps } from 'react';
-import { Pressable, Text, View } from 'react-native';
+import { Pressable, Text, View, type StyleProp, type ViewStyle } from 'react-native';
 
 import { colors, radii, spacing } from '@/theme/tokens';
 
-interface AccessibleButtonProps extends Omit<ComponentProps<typeof Pressable>, 'children'> {
+interface AccessibleButtonProps extends Omit<
+  ComponentProps<typeof Pressable>,
+  'children' | 'style'
+> {
   label: string;
   hint?: string;
   icon?: string;
   variant?: 'primary' | 'secondary' | 'destructive';
+  style?: StyleProp<ViewStyle>;
 }
 
 export function AccessibleButton({
@@ -50,7 +54,7 @@ export function AccessibleButton({
           opacity: disabled ? 0.45 : pressed ? 0.7 : 1,
           justifyContent: 'center',
         },
-        typeof style === 'function' ? style({ pressed, hovered: false }) : style,
+        style,
       ]}
       {...props}
     >
