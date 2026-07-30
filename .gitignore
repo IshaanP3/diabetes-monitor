@@ -1,0 +1,9 @@
+app/.expo/
+app/dist/
+app/node_modules/
+app/coverage/
+app/.env*.local
+.agents/
+app/.claude/
+app/AGENTS.md
+app/CLAUDE.md
