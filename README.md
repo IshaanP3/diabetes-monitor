@@ -169,6 +169,8 @@ Completed:
 Next steps:
 
 - [ ] Complete a physical-device VoiceOver and maximum Dynamic Type audit
+- [ ] Connect directly to supported Bluetooth-enabled glucose monitors for optional reading import
+- [ ] Add opt-in AI photo detection for scale readings and meal identification, with user review before saving
 - [ ] Replace the placeholder iOS bundle identifier
 - [ ] Finalize App Store icon, splash artwork, and store copy
 - [ ] Evaluate encrypted-at-rest storage in a development build
